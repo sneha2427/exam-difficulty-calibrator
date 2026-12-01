@@ -1,0 +1,32 @@
+
+question,difficulty
+Define a variable in Python,Easy
+What is a computer,Easy
+List two input devices,Easy
+What is an algorithm,Easy
+Define a database,Easy
+What is a loop in programming,Easy
+Name two operating systems,Easy
+What is the full form of CPU,Easy
+Define a function in Python,Easy
+What is a primary key,Easy
+Explain the difference between a list and tuple,Medium
+Describe the software development life cycle,Medium
+Explain primary key and foreign key,Medium
+Write a Python program to find the largest of three numbers,Medium
+Compare supervised and unsupervised learning,Medium
+Explain the working of K nearest neighbours,Medium
+Describe the steps in training a machine learning model,Medium
+Explain normalization in data preprocessing,Medium
+Explain precision recall and F1 score,Medium
+Compare linear regression and logistic regression,Medium
+Design a machine learning pipeline for fraud detection,Hard
+Derive the gradient descent update rule,Hard
+Develop an evaluation strategy for an imbalanced dataset,Hard
+Design a hospital database and explain normalization up to 3NF,Hard
+Analyse time and space complexity of sorting algorithms,Hard
+Compare three classification algorithms and justify the best model,Hard
+Explain overfitting and underfitting with solutions,Hard
+Calculate information gain for a decision tree,Hard
+Evaluate privacy risks of a face recognition system,Hard
+Design an end to end text classification system,Hard
